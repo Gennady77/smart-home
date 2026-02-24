@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "lib",
+    "smart-home"
+]
+resolver = "2"

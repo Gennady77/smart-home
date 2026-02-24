@@ -1,0 +1,26 @@
+[package]
+name = "smart-home"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name="thermometer-simulator"
+path="src/thermometer-simulator.rs"
+
+[[bin]]
+name="main"
+path="src/main.rs"
+
+[[bin]]
+name="socket-simulator"
+path="src/socket-simulator.rs"
+
+[dependencies]
+io = "0.0.2"
+rand = "0.9.2"
+tokio = { version = "1.47.1", features = ["full"] }
+lib = { path = "../lib" }
+anyhow = "1.0.100"
+shlex = "1.3.0"
+clap = "4.5.48"
+regex = "1.11.3"
